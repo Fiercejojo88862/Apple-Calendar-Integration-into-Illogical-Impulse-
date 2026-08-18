@@ -1,0 +1,6 @@
+[Unit]
+Description=Apple Calendar Event Notifier
+
+[Service]
+Type=oneshot
+ExecStart=%h/.config/hypr/scripts/calendar-notify.sh

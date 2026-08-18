@@ -1,0 +1,9 @@
+[Unit]
+Description=Run Apple Calendar Event Notifier every minute
+
+[Timer]
+OnCalendar=*:*
+Persistent=true
+
+[Install]
+WantedBy=timers.target

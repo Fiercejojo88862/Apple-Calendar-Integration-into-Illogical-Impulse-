@@ -1,0 +1,6 @@
+*.ics
+/tmp/
+status/
+calendars/
+config
+!config.example
